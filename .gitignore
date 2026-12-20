@@ -1,0 +1,12 @@
+# elimorris-core local ignores (db34d4)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+.ruff_cache/
+*.log
