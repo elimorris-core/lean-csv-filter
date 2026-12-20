@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lean-csv-filter"
+version = "0.4.6"
+description = "Lightweight Python CLI utility (db34d4) for csv filter with clean stdout formatting."
+authors = [{ name = "elimorris-core" }]
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "BSD-3-Clause" }
+dependencies = []
+
+[project.scripts]
+csv-filter = "csv_filter.cli:main"
